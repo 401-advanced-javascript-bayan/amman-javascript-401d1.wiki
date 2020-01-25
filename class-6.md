@@ -1,0 +1,6 @@
+HTTP
+The Hyper Text Transfer Protocol (HTTP) is a stateless request-response application layer protocol. HTTP is used to build distributed, collaborative, hypermedia information systems. HTTP is the foundation for the world wide web. Applications built using HTTP subscribe to the client-server computing model. In the client-server computing model a host designed to provide a service is called a server. Clients are hosts that make requests to that service. The HTTP specification defines how requests and responses should be formatted, but not what a service should represent. 
+HTTP Response
+A HTTP/1.1 response is also formatted in text and transferred using TCP. The first line of the response contains the HTTP VERSION, STATUS CODE, and STATUS MESSAGE. The following lines are the request headers and are formatted exactly the same way as the request headers. The header section of the request is terminated with an empty line. An optional body follows the header section.
+Documenting Existing APIs
+Documentation can be auto-generated from an API definition. But what if your existing API doesn’t have a definition? We offer the open source Swagger Inflector to generate the OpenAPI definitions during runtime. If you want to speed up this process, you and your team can also try Swagger Inspector to automatically generate the OpenAPI file for any end point.
